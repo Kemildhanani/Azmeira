@@ -1,0 +1,1 @@
+export const imageCredits='Product image URLs and original-source links are supplied in the demo catalogue. Licensing must be verified on each linked source before public commercial use. Lifestyle category imagery is used for this non-commercial visual demo only.';

@@ -1,0 +1,1 @@
+export const brand = { name:'Azmeira', tagline:'Elegance in Every Detail.', logo:'/images/brand/azmeira-logo.png', email:'hello@azmeira.demo', phone:'+91 90000 00000', instagram:'#', announcement:'Complimentary demo shipping on orders above ₹999', socials:{instagram:'#',facebook:'#',pinterest:'#'} } as const;

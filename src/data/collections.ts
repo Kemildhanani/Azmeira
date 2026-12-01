@@ -1,0 +1,1 @@
+export const collections=['Everyday Essentials','Minimalist Jewellery','Anti-Tarnish Collection — demo','Royal Collection','Festive Collection','Wedding Collection','Office Wear','Party Wear','Premium Collection','Gifting Collection','New Arrivals','Best Sellers'];

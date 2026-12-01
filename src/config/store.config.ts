@@ -1,0 +1,1 @@
+export const storeConfig = { shippingCharge:49, freeShippingThreshold:999, coupons:{WELCOME10:{type:'percent',value:10},AZMEIRA15:{type:'percent',value:15},FIRST100:{type:'flat',value:100,min:999}} } as const;
