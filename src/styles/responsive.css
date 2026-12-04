@@ -2,3 +2,28 @@
 @media(max-width:860px){.hero{display:block;min-height:0}.hero-copy{padding:76px clamp(28px,7vw,68px) 52px}.hero .image-reveal{height:min(66vw,540px);min-height:420px}.hero-note{bottom:32px;right:32px}.scroll-cue{color:var(--brand-surface);left:clamp(28px,7vw,68px);bottom:28px}.editorial,.story{grid-template-columns:1fr}.editorial>.image-reveal{height:480px}.editorial>div{padding:80px 9vw}.story-image{height:500px}.story>div:last-child{padding:80px 9vw}.occasion{grid-template-columns:1fr;gap:32px;padding:80px 9vw}.benefits{grid-template-columns:repeat(2,1fr)}footer{grid-template-columns:repeat(2,1fr)}.footer-brand{grid-column:1/-1}}
 @media(max-width:600px){.announcement{padding:8px 14px;font-size:.62rem}.announcement span{display:none}header{height:72px;padding:0 14px}.brand.logo,.brand.logo img{width:106px;height:64px}.actions{gap:0}.hero-copy{padding:62px 22px 46px}.hero h1{font-size:clamp(3.25rem,15vw,4.35rem);line-height:.86}.hero-copy>p:not(.eyebrow){font-size:.92rem}.hero-buttons{display:grid;grid-template-columns:1fr;margin-top:25px}.hero-buttons .button{width:100%}.hero .image-reveal{height:110vw;min-height:340px;max-height:470px}.hero-note{right:20px;bottom:22px}.scroll-cue{left:22px;bottom:18px;font-size:.52rem}.category-grid,.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.category-card{height:220px}.section{padding:62px 20px}.section-heading{gap:14px;margin-bottom:26px}.section-heading h2{font-size:clamp(2.55rem,12vw,3.25rem)}.section-heading .text-link{white-space:nowrap;font-size:.56rem}.listing-hero,.simple-head{padding:55px 20px 30px}.listing-layout{padding:28px 15px 65px}.filters label{display:flex;width:100%;margin-right:0}.listing-products{grid-template-columns:repeat(2,minmax(0,1fr))}.product-detail{padding:0 20px;margin:20px auto 65px}.detail-image img{height:min(120vw,500px)}.detail-copy h1{font-size:clamp(3.2rem,14vw,4.1rem)}.detail-meta{grid-template-columns:1fr 1fr}.add-row{flex-wrap:wrap}.add-row .grow{order:3;flex-basis:100%}.cart-layout,.checkout-layout{padding:0 20px 65px}.cart-item{grid-template-columns:82px 1fr auto;gap:10px}.cart-item img{width:82px;height:106px}.checkout-form{padding:20px;display:block}.checkout-form label{display:block;margin:14px 0}.payment-options{display:flex;flex-direction:column}.collection-list{padding:35px 20px 65px}.collection-list a{grid-template-columns:32px 1fr 20px;gap:10px}.collection-list p{display:none}.info-page,.auth{padding:70px 24px}.info-page h1,.auth h1{font-size:clamp(3.9rem,17vw,4.8rem)}footer{padding:48px 24px 20px;gap:30px}.footer-brand{grid-column:span 2}}
 @media(max-width:380px){.hero h1{font-size:3rem}.hero .image-reveal{min-height:300px}.product-grid{gap:14px 8px}.product-card{padding:4px}.product-card .product-info h3{font-size:1.13rem}.product-card .price{gap:5px}.product-card .add-link{font-size:.57rem}.category-card{height:190px}.mobile-menu{inset:0 10% 0 0}}
+@media(max-width:960px){
+  .hero{grid-template-columns:minmax(300px,42%) minmax(0,58%)}
+  .hero-copy{padding:64px 38px}
+  .hero h1{font-size:clamp(3.7rem,7vw,5rem)}
+  .hero-bestsellers{grid-template-columns:140px minmax(0,1fr)}
+}
+@media(max-width:860px){
+  .hero{height:auto;min-height:0;display:grid;grid-template-columns:1fr}
+  .hero-copy{min-height:390px;padding:68px 7vw 54px}
+  .hero .image-reveal{height:460px}
+  .hero-dots{left:50%;bottom:20px}
+  .hero-bestsellers{grid-template-columns:120px minmax(0,1fr);padding:10px 20px}
+  .hero-bestsellers-grid{grid-template-columns:repeat(5,minmax(74px,1fr));gap:6px}
+  .hero-bestseller>div{height:78px}
+}
+@media(max-width:600px){
+  .hero-copy{min-height:360px;padding:58px 22px 46px}
+  .hero h1{font-size:clamp(3.5rem,15vw,4.5rem)}
+  .hero-copy>p:not(.eyebrow){font-size:1.05rem}
+  .hero .image-reveal{height:390px;min-height:390px}
+  .hero-bestsellers{display:block;padding:12px 20px 16px}
+  .hero-bestsellers-title{flex-direction:row;justify-content:space-between;align-items:center;margin-bottom:10px}
+  .hero-bestsellers-grid{grid-template-columns:repeat(5,minmax(58px,1fr))}
+  .hero-bestseller>div{height:72px}
+}
