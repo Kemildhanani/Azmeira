@@ -1,1 +1,12 @@
-:root { --brand-primary:#C5A46D; --brand-background:#F8F5EF; --brand-secondary:#193C33; --brand-foreground:#222222; --brand-surface:#FFFFFF; }
+:root {
+  --brand-primary:#C5A059;
+  --brand-gold:#C5A059;
+  --brand-background:#F5F0E6;
+  --brand-cream:#F5F0E6;
+  --brand-secondary:#123D32;
+  --brand-emerald:#123D32;
+  --brand-sage:#82988A;
+  --brand-foreground:#123D32;
+  --brand-surface:#FFFFFF;
+  --brand-white:#FFFFFF;
+}
